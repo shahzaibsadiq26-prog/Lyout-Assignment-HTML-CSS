@@ -1,0 +1,23 @@
+div.parents{
+background-color: blue;
+height: 650px;
+width: 650px;
+margin: auto;
+position:relative;  
+ border-bottom-left-radius: 100%;
+    border-bottom-right-radius: 100%;
+border-top-left-radius: 100%;
+border-top-right-radius: 100%;
+}
+div.child{
+       background-color: brown;
+       height: 250px;
+       width: 250px;
+       position: absolute;
+       bottom:415px;
+       left: 415px;
+       border-top-left-radius: 75%;
+       border-top-right-radius: 75%;
+       border-bottom-left-radius: 75%;
+       border-bottom-right-radius: 75%;
+}
